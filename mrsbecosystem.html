@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRSB Hub - Portail Officiel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        mrsb: {
+                            gold: '#eab308',
+                            lightgold: '#facc15',
+                            dark: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float 6s ease-in-out 3s infinite;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .card-glow-gold:hover {
+            box-shadow: 0 0 50px rgba(234, 179, 8, 0.25);
+        }
+    </style>
+</head>
+<body class="h-full bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-white overflow-x-hidden flex flex-col justify-between">
+
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px]"></div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-yellow-600/10 rounded-full blur-[120px]"></div>
+    </div>
+
+    <header class="relative z-10 w-full max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-yellow-300 flex items-center justify-center shadow-lg shadow-amber-500/20 font-extrabold text-slate-950 tracking-wider">
+                M
+            </div>
+            <span class="text-xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-amber-400 via-white to-yellow-200">
+                MRSB ECOSYSTEM
+            </span>
+        </div>
+        <div class="hidden sm:flex items-center space-x-2 text-xs font-semibold px-3 py-1.5 rounded-full glass-panel text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            <span>Systèmes Opérationnels</span>
+        </div>
+    </header>
+
+    <main class="relative z-10 max-w-6xl mx-auto px-6 py-8 md:py-12 flex-grow flex flex-col justify-center items-center w-full">
+        
+        <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-white">
+                Choisissez votre <span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-yellow-200">destination</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl font-normal">
+                Accédez instantanément à nos plateformes officielles. Sélectionnez l'espace de votre choix ci-dessous.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-5xl">
+
+            <!-- Card 1: mrsb.pages.dev -->
+            <a href="https://mrsb.pages.dev" target="_blank" rel="noopener noreferrer" 
+               class="group relative rounded-3xl glass-panel p-8 md:p-10 transition-all duration-500 transform hover:-translate-y-2 card-glow-gold flex flex-col justify-between overflow-hidden cursor-pointer border border-slate-800 hover:border-amber-500/50">
+                
+                <div class="absolute inset-0 bg-gradient-to-br from-amber-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+                <div class="relative z-10">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                        </svg>
+                    </div>
+
+                    <div class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 mb-3">
+                        Salon de Coiffure
+                    </div>
+
+                    <h2 class="text-2xl md:text-3xl font-bold text-white mb-3 group-hover:text-amber-400 transition-colors">
+                        mrsb.pages.dev
+                    </h2>
+
+                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-8">
+                        Découvrez notre plateforme centrale, nos services web, nos actualités et l'ensemble de nos solutions connectées.
+                    </p>
+                </div>
+
+                <div class="relative z-10 flex items-center justify-between pt-6 border-t border-slate-800/80 group-hover:border-amber-500/30 transition-colors">
+                    <span class="text-sm font-semibold text-amber-400 group-hover:translate-x-1 transition-transform">Visiter la page</span>
+                    <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition-all shadow-md">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 2: mrsbstock.pages.dev -->
+            <a href="https://mrsbstock.pages.dev" target="_blank" rel="noopener noreferrer" 
+               class="group relative rounded-3xl glass-panel p-8 md:p-10 transition-all duration-500 transform hover:-translate-y-2 card-glow-gold flex flex-col justify-between overflow-hidden cursor-pointer border border-slate-800 hover:border-amber-500/50">
+                
+                <div class="absolute inset-0 bg-gradient-to-br from-yellow-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+                <div class="relative z-10">
+                    <div class="w-14 h-14 rounded-2xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center text-yellow-400 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+
+                    <div class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 mb-3">
+                        Gestion & Stocks
+                    </div>
+
+                    <h2 class="text-2xl md:text-3xl font-bold text-white mb-3 group-hover:text-yellow-400 transition-colors">
+                        mrsbstock.pages.dev
+                    </h2>
+
+                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-8">
+                        Accédez à votre espace de gestion d'inventaire, de suivi de stock et aux outils professionnels dédiés.
+                    </p>
+                </div>
+
+                <div class="relative z-10 flex items-center justify-between pt-6 border-t border-slate-800/80 group-hover:border-yellow-500/30 transition-colors">
+                    <span class="text-sm font-semibold text-yellow-400 group-hover:translate-x-1 transition-transform">Visiter la page</span>
+                    <div class="w-10 h-10 rounded-full bg-yellow-500/10 flex items-center justify-center text-yellow-400 group-hover:bg-yellow-500 group-hover:text-slate-950 transition-all shadow-md">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer class="relative z-10 w-full max-w-7xl mx-auto px-6 py-6 text-center text-slate-500 text-xs sm:text-sm border-t border-slate-900">
+        <p>&copy; 2026 MRSB. Tous droits réservés. Redirection sécurisée vers les plateformes officielles.</p>
+    </footer>
+
+</body>
+</html>
